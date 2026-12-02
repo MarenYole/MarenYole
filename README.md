@@ -1,8 +1,4 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0284c7&height=210&section=header&text=MarenYole&fontSize=56&fontColor=f8fafc&fontAlignY=38&desc=Full-Stack%20Edge%20Developer%20%7C%20Linux%20Systems%20Programmer%20%7C%20Applied%20ML%20%26%20Tooling&descAlignY=62&descSize=16&animation=fadeIn" alt="MarenYole Header Banner" />
-</div>
-
-<div align="center">
   <a href="https://github.com/MarenYole">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+zero-idle-waste+Linux+systems+in+C99+%26+Rust;Shipping+edge-rendered+web+apps+on+Astro+%26+Cloudflare;Designing+modular+backends%2C+databases+%26+RBAC+systems;Automating+ML%2C+NLP+%26+large-scale+localization+pipelines" alt="Typing SVG" />
   </a>
